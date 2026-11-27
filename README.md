@@ -203,6 +203,17 @@ double the valuation under 21 to 38% below at 33+." "Shipped the analysis as a
 rebuildable DuckDB pipeline with one SQL file per question and a Power BI
 report spec."
 
+### Power BI report
+
+The numbers above are also published as a five page Power BI report. The
+overview page and the buying clubs page are shown below; the full report,
+including sellers, players and the model check, is in
+[analysis/powerbi/overpayment_report.pdf](analysis/powerbi/overpayment_report.pdf).
+
+![Power BI overview page](analysis/powerbi/page1_overview.png)
+
+![Power BI buying clubs page](analysis/powerbi/page2_buyers.png)
+
 ## Next steps
 
 - Test the frozen models on 2026 transfers. Blocked until a 2025-26 FBref
